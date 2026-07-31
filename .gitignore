@@ -89,6 +89,9 @@ web_modules/
 .env.production.local
 .env.local
 
+# local runtime config (contains personal API keys / provider prefs)
+config.json
+
 # parcel-bundler cache (https://parceljs.org/)
 .cache
 .parcel-cache
